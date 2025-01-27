@@ -1,4 +1,5 @@
-# Mapa Mental 
+# Mapa Mental
+# Carlos Correa - Jhordy Camacas - Eduardo Peñarreta 
 
 ![Captura de pantalla 2025-01-27 080231](https://github.com/user-attachments/assets/f88ff31e-5afc-47cc-81b5-c37bb0dcb2a9)
 
